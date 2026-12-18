@@ -1,0 +1,15 @@
+.venv
+bin
+enhanced
+output
+runpod/ddcolor
+runpod/models
+music/options
+__pycache__
+**/__pycache__
+*.mp4
+*.pyc
+runpod/rclone.conf
+.ai33_key
+.elevenlabs_key
+.git

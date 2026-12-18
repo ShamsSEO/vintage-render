@@ -1,0 +1,78 @@
+# FINAL manifest (file start dur) — corrected timestamps + SRT durations
+middleton_family_at_the_worlds_fair_1939.mp4 636 12.15
+ToNewHorizons_1940.mp4 1030 11.38
+Medicusc1939_2.mp4 712 10.87
+CityTheP1939.mp4 728 12.84 bw
+ToNewHorizons_1940.mp4 1070 10.23
+ToNewHorizons_1940.mp4 1130 9.43
+Medicus_Reel1_1939.mp4 324 6.65
+Medicus_Reel1_1939.mp4 54 8.07
+Medicusc1939_2.mp4 678 9.28
+Medicus_Reel1_1939.mp4 162 9.51
+Medicus_Reel1_1939.mp4 243 5.62
+middleton_family_at_the_worlds_fair_1939.mp4 680 9.29
+middleton_family_at_the_worlds_fair_1939.mp4 748 9.07
+middleton_family_at_the_worlds_fair_1939.mp4 816 7.68
+middleton_family_at_the_worlds_fair_1939.mp4 952 8.39
+ToNewHorizons_1940.mp4 600 9.61
+ToNewHorizons_1940.mp4 785 8.4
+ToNewHorizons_1940.mp4 905 10.45
+ToNewHorizons_1940.mp4 1100 7.81
+ToNewHorizons_1940.mp4 1160 7.49
+middleton_family_at_the_worlds_fair_1939.mp4 2108 6.63
+middleton_family_at_the_worlds_fair_1939.mp4 2040 6.75
+middleton_family_at_the_worlds_fair_1939.mp4 2176 7.91
+middleton_family_at_the_worlds_fair_1939.mp4 544 8.51
+ToNewHorizons_1940.mp4 580 10.05
+CityTheP1939.mp4 234 7.23 bw
+CityTheP1939.mp4 156 8.14 bw
+CityTheP1939.mp4 390 7.91 bw
+CityTheP1939.mp4 351 8.31 bw
+CityTheP1939.mp4 377 6.64 bw
+CityTheP1939.mp4 273 6.39 bw
+CityTheP1939.mp4 338 5.79 bw
+middleton_family_at_the_worlds_fair_1939.mp4 418 6.69
+middleton_family_at_the_worlds_fair_1939.mp4 204 7.15
+ToNewHorizons_1940.mp4 170 7.69 bw
+middleton_family_at_the_worlds_fair_1939.mp4 3060 8.97
+CityTheP1939.mp4 429 8.38 bw
+middleton_family_at_the_worlds_fair_1939.mp4 2856 7.75
+CityTheP1939.mp4 533 8.05 bw
+CityTheP1939.mp4 723 9.61 bw
+ToNewHorizons_1940.mp4 310 9.27 bw
+CityTheP1939.mp4 481 7.54 bw
+CityTheP1939.mp4 611 8.14 bw
+CityTheP1939.mp4 689 8.27 bw
+CityTheP1939.mp4 741 8.55 bw
+CityTheP1939.mp4 780 7.4 bw
+CityTheP1939.mp4 923 8.26 bw
+ToNewHorizons_1940.mp4 340 7.4 bw
+CityTheP1939.mp4 819 6.16 bw
+ToNewHorizons_1940.mp4 290 6.39 bw
+Medicus_Reel1_1939.mp4 85 7.11
+Medicusc1939_2.mp4 416 9.64
+Medicusc1939_2.mp4 490 4.63
+Medicus_Reel1_1939.mp4 594 3.76
+Medicus_Reel1_1939.mp4 567 7.45
+Medicusc1939_2.mp4 780 7.14
+Medicus_Reel1_1939.mp4 900 7.52
+Medicus_Reel1_1939.mp4 1000 8.14
+middleton_family_at_the_worlds_fair_1939.mp4 2788 6.92
+middleton_family_at_the_worlds_fair_1939.mp4 2652 8.53
+Medicus_Reel1_1939.mp4 1215 8.68
+Medicus_Reel1_1939.mp4 648 7.97
+Medicus_Reel1_1939.mp4 1050 8.73
+CityTheP1939.mp4 494 12.15 bw
+middleton_family_at_the_worlds_fair_1939.mp4 1360 6.35
+middleton_family_at_the_worlds_fair_1939.mp4 1836 6.4
+middleton_family_at_the_worlds_fair_1939.mp4 1348 8.57
+CityTheP1939.mp4 767 5.9 bw
+CityTheP1939.mp4 468 8.82 bw
+ToNewHorizons_1940.mp4 1255 8.5
+Medicusc1939_2.mp4 614 8.2
+middleton_family_at_the_worlds_fair_1939.mp4 2248 6.93
+middleton_family_at_the_worlds_fair_1939.mp4 2992 8.27
+middleton_family_at_the_worlds_fair_1939.mp4 2312 9.3
+middleton_family_at_the_worlds_fair_1939.mp4 1768 7.74
+ToNewHorizons_1940.mp4 1300 6.44
+middleton_family_at_the_worlds_fair_1939.mp4 2380 10.43

@@ -1,0 +1,45 @@
+# FOOTAGE-FIRST clips for america-1939-v3  (FILE START DUR) — durations taken from the SRT so each shot matches its sentence
+# Each line's narration is noted; the footage shows exactly that.
+
+# "crowd gathered around a machine shaped like a man" -> ROBOT wide + crowd
+middleton_family_at_the_worlds_fair_1939.mp4 2090 5.92
+# "His name was Elektro... walk, move hands, speak... almost alive" -> ROBOT
+middleton_family_at_the_worlds_fair_1939.mp4 2100 8.47
+# "sealed a time capsule... five thousand years" -> TIME CAPSULE cone (A.D.1939-6939, visible 636s)
+middleton_family_at_the_worlds_fair_1939.mp4 636 7.21
+# "a message to a future brighter than their own" -> World's Fair wall/entrance
+Medicusc1939_2.mp4 712 4.11
+# "strange new machine turn its lens... Television, first time" -> 1939 TV CAMERA
+middleton_family_at_the_worlds_fair_1939.mp4 835 8.21
+# "everywhere people leaned in, wide-eyed, watching the future" -> crowd watching demo
+middleton_family_at_the_worlds_fair_1939.mp4 1348 7.22
+# "smaller delights. A penguin pool, children at the rails" -> PENGUINS
+Medicusc1939_2.mp4 416 7.00
+# "forty-four million came. Families streaming through the gates" -> crowd entering fair
+Medicusc1939_2.mp4 678 7.07
+# "most did not live in that world yet. At home... a single table" -> FAMILY DINNER
+middleton_family_at_the_worlds_fair_1939.mp4 418 6.61
+# "the America they knew. A white church on a quiet green" -> WHITE CHURCH
+CityTheP1939.mp4 273 4.45
+# "fields cut by hand" -> FARM scything
+CityTheP1939.mp4 374 1.98
+# "iron shaped over an open fire" -> BLACKSMITH forge
+CityTheP1939.mp4 424 2.52
+# "work done slowly, by hands... one season at a time" -> CRAFTSMAN weaving
+CityTheP1939.mp4 324 6.03
+# "the fair was selling a promise. That all of this was ending" -> 'World without electricity' exhibit
+middleton_family_at_the_worlds_fair_1939.mp4 1870 4.08
+# "tomorrow would be clean and bright and easy" -> bright fair exhibit
+middleton_family_at_the_worlds_fair_1939.mp4 1498 4.07
+# "the mechanical man seemed to prove it" -> ROBOT callback
+middleton_family_at_the_worlds_fair_1939.mp4 2100 2.65
+# "no one could know how close the real future already was" -> crowded city street
+CityTheP1939.mp4 822 6.47
+# "within weeks, war would break out in Europe" -> billowing smoke / industry
+CityTheP1939.mp4 723 2.80
+# "world of tomorrow would arrive, but not the one the robot promised" -> grim tenements
+CityTheP1939.mp4 523 4.80
+# "the lights of the fair went out" -> quiet: boys on a bench
+Medicusc1939_2.mp4 614 1.92
+# "the bright future would have to wait a very long time" -> cozy home, fireplace
+middleton_family_at_the_worlds_fair_1939.mp4 2248 6.6

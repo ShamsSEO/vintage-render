@@ -1,0 +1,15 @@
+# Cloudflare R2 config for rclone — COPY this to rclone.conf and fill the two keys.
+# NEVER commit the real keys. Keep rclone.conf out of git/R2.
+#
+# Make the keys in Cloudflare dashboard: R2 -> Manage R2 API Tokens -> Create API Token
+# (Object Read & Write). You get an Access Key ID and a Secret Access Key.
+
+[r2]
+type = s3
+provider = Cloudflare
+access_key_id = PUT_YOUR_R2_ACCESS_KEY_ID_HERE
+secret_access_key = PUT_YOUR_R2_SECRET_ACCESS_KEY_HERE
+endpoint = https://001d17862e5aa609a40b2f05b27b8e46.r2.cloudflarestorage.com
+acl = private
+region = auto
+no_check_bucket = true
