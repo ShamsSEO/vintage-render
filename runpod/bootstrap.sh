@@ -5,7 +5,7 @@ exec > >(tee -a /workspace/boot.log) 2>&1
 echo "===== BOOT $(date) ====="
 
 : "${R2_KEY_ID:?}"; : "${R2_SECRET:?}"
-R2_ENDPOINT="${R2_ENDPOINT:-https://001d17862e5aa609a40b2f05b27b8e46.r2.cloudflarestorage.com}"
+R2_ENDPOINT="${R2_ENDPOINT:-https://YOUR_R2_ACCOUNT_ID.r2.cloudflarestorage.com}"
 
 apt-get update -qq && apt-get install -y -qq curl unzip ca-certificates >/dev/null 2>&1 || true
 curl -fsSL https://rclone.org/install.sh | bash >/dev/null 2>&1

@@ -12,7 +12,7 @@ ROOT="/workspace/restore-pipeline"
 cd "$ROOT"
 exec > >(tee -a /workspace/job.log) 2>&1
 
-R2_ENDPOINT="${R2_ENDPOINT:-https://001d17862e5aa609a40b2f05b27b8e46.r2.cloudflarestorage.com}"
+R2_ENDPOINT="${R2_ENDPOINT:-https://YOUR_R2_ACCOUNT_ID.r2.cloudflarestorage.com}"
 R="r2:datacollection/vintage"
 mkdir -p "$ROOT/rc"
 cat > "$ROOT/rc/rclone.conf" <<EOF

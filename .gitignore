@@ -1,0 +1,15 @@
+# secrets — NEVER commit
+rclone.conf
+*.key
+.gh_token
+.env
+# pod/session state
+.active_pod
+# data (lives in R2, not git)
+runpod/input-clips/
+runpod/footage/
+runpod/enhanced/
+# junk
+.DS_Store
+__pycache__/
+*.pyc
